@@ -43,9 +43,17 @@ export const navLinks = [
     id: 'about',
     title: 'About',
   },
+  // {
+  //   id: 'projects',
+  //   title: 'Projects',
+  // },
   {
-    id: 'projects',
-    title: 'Projects',
+    id: 'experinces',
+    title: 'Experinces',
+  },
+  {
+    id: 'skills',
+    title: 'Skills',
   },
   {
     id: 'contact',
