@@ -38,12 +38,12 @@ const Hero = () => {
 
           <div>
             <h1
-              className={`${styles.heroMidText} text-eerieBlack font-poppins uppercase`}
+              className={`${styles.heroMidText} sm:block text-eerieBlack font-poppins uppercase`}
               style={{ whiteSpace: 'nowrap' }}
             >
               Hi, I'm{' '}
               <span
-                className="m-2 sm:text-battleGray text-eerieBlack text-[50px] font-mova font-bold uppercase"
+                className="m-2 sm:text-battleGray text-eerieBlack lg:text-[50px]  font-mova font-bold uppercase"
                 style={{ whiteSpace: 'nowrap' }}
               >
                 Akash Karmacharya
