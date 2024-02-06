@@ -26,6 +26,7 @@ import {
   scikitlearn,
   nltk,
   jenkins,
+  rasa,
   komikult, //
   leaderboard,
   math,
@@ -86,6 +87,10 @@ const services = [
 
 const technologies = [
   {
+    name: 'Python',
+    icon: python,
+  },
+  {
     name: 'Milvus',
     icon: milvus,
   },
@@ -110,6 +115,10 @@ const technologies = [
     icon: nltk,
   },
   {
+    name: 'Django',
+    icon: django,
+  },
+  {
     name: 'HTML',
     icon: html,
   },
@@ -132,14 +141,6 @@ const technologies = [
   {
     name: 'Node JS',
     icon: nodejs,
-  },
-  {
-    name: 'Python',
-    icon: python,
-  },
-  {
-    name: 'Django',
-    icon: django,
   },
   {
     name: 'MySQL',
@@ -176,6 +177,10 @@ const technologies = [
   {
     name: 'Jenkins',
     icon: jenkins,
+  },
+  {
+    name: 'Rasa Chatbot',
+    icon: rasa,
   },
 ];
 

@@ -46,6 +46,7 @@ import matplotlib from './tech/matplotlib.png';
 import scikitlearn from './tech/scikitlearn.png';
 import nltk from './tech/nltk.png';
 import jenkins from './tech/jenkins.png';
+import rasa from './tech/rasa.png';
 
 import coverhunt from './company/coverhunt.png';
 import dcc from './company/dcc.png';
@@ -103,6 +104,7 @@ export {
   matplotlib,
   scikitlearn,
   nltk,
+  rasa,
   jenkins, //------
   komikult,
   leaderboard,
