@@ -42,11 +42,11 @@ const About = () => {
       >
 
     I am currently completing my end-of-study internship as a 
-    <strong>Backend Engineer</strong> at 
+    <strong> Backend Engineer</strong> at 
     <a href="https://qonto.com" target="_blank"> Qonto</a>. 
     I am in the final year of my <strong>Master’s degree in Computer Science</strong>, 
     specializing in <strong>Software Engineering</strong> at 
-    <strong>EPITA, Paris, France</strong>.
+    <strong> EPITA, Paris, France</strong>.
  Throughout
         my journey I have been motivated by ambition. Have consistently achieved
         positive outcomes across a range of projects. I possess experience, in
