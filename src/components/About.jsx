@@ -43,7 +43,7 @@ const About = () => {
 
     I am currently completing my end-of-study internship as a 
     <strong>Backend Engineer</strong> at 
-    <a href="https://qonto.com" target="_blank"> Qont</a>. 
+    <a href="https://qonto.com" target="_blank"> Qonto</a>. 
     I am in the final year of my <strong>Master’s degree in Computer Science</strong>, 
     specializing in <strong>Software Engineering</strong> at 
     <strong>EPITA, Paris, France</strong>.
