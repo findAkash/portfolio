@@ -47,11 +47,16 @@ import scikitlearn from './tech/scikitlearn.png';
 import nltk from './tech/nltk.png';
 import jenkins from './tech/jenkins.png';
 import rasa from './tech/rasa.png';
+import go from './tech/go.png';
 
 import coverhunt from './company/coverhunt.png';
 import dcc from './company/dcc.png';
 import kelhel from './company/kelhel.png';
 import microverse from './company/microverse.png';
+import digi from './company/digi.png'
+import qonto from './company/qonto.png'
+import ltech from './company/ltech.png'
+import globalTalent from './company/globalTalent.png'
 
 import komikult from './projects/komikult.png';
 import leaderboard from './projects/leaderboard.png';
@@ -105,6 +110,7 @@ export {
   scikitlearn,
   nltk,
   rasa,
+  go,
   jenkins, //------
   komikult,
   leaderboard,
@@ -116,4 +122,8 @@ export {
   dcc,
   kelhel,
   microverse,
+  digi,
+  qonto,
+  ltech,
+  globalTalent
 };

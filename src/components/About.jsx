@@ -40,8 +40,14 @@ const About = () => {
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]"
       >
-        I am currently pursuing a Masters degree in Computer Science
-        specializing in Software Engineering at EPITA, Paris, France. Throughout
+
+    I am currently completing my end-of-study internship as a 
+    <strong>Backend Engineer</strong> at 
+    <a href="https://apple.com" target="_blank">Apple</a>. 
+    I am in the final year of my <strong>Master’s degree in Computer Science</strong>, 
+    specializing in <strong>Software Engineering</strong> at 
+    <strong>EPITA, Paris, France</strong>.
+ Throughout
         my journey I have been motivated by ambition. Have consistently achieved
         positive outcomes across a range of projects. I possess experience, in
         programming languages and platforms allowing me to effectively tackle
@@ -50,6 +56,7 @@ const About = () => {
         Possess a work ethic. I am committed to learning and growth within my
         field as evidenced by my passion, for IT. Given my expertise I believe
         that I can bring value to any organization.
+        
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">

@@ -22,6 +22,7 @@ import {
   milvus,
   numpy,
   panda,
+  go,
   // matplotlib,
   scikitlearn,
   nltk,
@@ -37,6 +38,10 @@ import {
   dcc,
   kelhel,
   microverse,
+  digi,
+  qonto,
+  ltech,
+  globalTalent
 } from '../assets';
 
 export const navLinks = [
@@ -86,6 +91,10 @@ const services = [
 ];
 
 const technologies = [
+  {
+    name: 'Go',
+    icon: go
+  },
   {
     name: 'Python',
     icon: python,
@@ -186,26 +195,41 @@ const technologies = [
 
 const experiences = [
   {
+    title: 'Backend Engineer',
+    company_name: 'Qonto',
+    icon: qonto,
+    iconBg: '#333333',
+    date: 'Feb 2025 - Present',
+  },
+  {
+    title: 'Softwarer Engineer',
+    company_name: 'GlobalTalent LLC',
+    icon: globalTalent,
+    iconBg: '#333333',
+    date: 'Nov 2023 - Aug 2024',
+  },
+  {
+    title: 'Software Developer',
+    company_name: 'Ltech Services Inc',
+    icon: ltech,
+    iconBg: '#333333',
+    date: 'Aug 2023 - Aug 2024',
+  },
+  {
+    title: 'Software Engineer',
+    company_name: 'Degi Technology Nepal',
+    icon: digi,
+    iconBg: '#333333',
+    date: 'Aug 2022 - Jul 2023',
+  },
+  {
     title: 'Python Developer',
     company_name: 'Trimax IT & Infrastructure Development',
     icon: coverhunt,
     iconBg: '#333333',
     date: 'Aug 2021 - Jul 2022',
   },
-  {
-    title: 'Software Engineer',
-    company_name: 'Degi Technology Nepal',
-    icon: microverse,
-    iconBg: '#333333',
-    date: 'Aug 2022 - Jul 2023',
-  },
-  {
-    title: 'Software Developer',
-    company_name: 'Ltech Services Inc',
-    icon: kelhel,
-    iconBg: '#333333',
-    date: 'Aug 2023 - Present',
-  },
+
 ];
 
 const projects = [

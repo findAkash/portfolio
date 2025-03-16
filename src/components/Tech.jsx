@@ -18,7 +18,7 @@ const Tech = () => {
           <div className="w-28 h-28" key={technology.name}>
             {/* <BallCanvas icon={technology.icon} /> */}
             <SquareBox
-              size={100}
+              size={50}
               icon={technology.icon}
               name={technology.name}
               index={index}
