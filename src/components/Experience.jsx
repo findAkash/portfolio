@@ -90,8 +90,11 @@ const Experience = () => {
                   className="w-[45%] h-[45%] object-contain"
                 />
               </div>
-            }>
-            <button
+            }><h3 className="text-jetLight text-[24px] font-bold font-beckman tracking-[2px]">
+                <a href='#contact'>Request for Resume</a>
+              </h3>
+              
+            {/* <button
               className="live-demo flex justify-between 
               sm:text-[18px] text-[14px] text-timberWolf 
               font-bold font-beckman items-center py-5 pl-3 pr-3 
@@ -123,7 +126,7 @@ const Experience = () => {
                 className="download-btn sm:w-[26px] sm:h-[26px] 
                 w-[23px] h-[23px] object-contain"
               />
-            </button>
+            </button> */}
           </VerticalTimelineElement>
         </VerticalTimeline>
       </div>

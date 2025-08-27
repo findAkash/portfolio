@@ -40,23 +40,22 @@ const About = () => {
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]"
       >
+        I’m currently working as a 
+        <strong> Backend Engineer in the Core Banking Team</strong> at 
+        <a href="https://qonto.com" target="_blank" rel="noopener noreferrer"> Qonto</a>, 
+        where I help build reliable and scalable systems at the heart of financial services.  
 
-    I am currently completing my end-of-study internship as a 
-    <strong> Backend Engineer</strong> at 
-    <a href="https://qonto.com" target="_blank"> Qonto</a>. 
-    I am in the final year of my <strong>Master’s degree in Computer Science</strong>, 
-    specializing in <strong>Software Engineering</strong> at 
-    <strong> EPITA, Paris, France</strong>.
- Throughout
-        my journey I have been motivated by ambition. Have consistently achieved
-        positive outcomes across a range of projects. I possess experience, in
-        programming languages and platforms allowing me to effectively tackle
-        complex technical challenges with a proactive and practical problem
-        solving approach. As an individual I am driven by self motivation.
-        Possess a work ethic. I am committed to learning and growth within my
-        field as evidenced by my passion, for IT. Given my expertise I believe
-        that I can bring value to any organization.
-        
+        I hold a <strong>Master’s degree in Computer Science</strong>, with a specialization in 
+        <strong> Software Engineering</strong>, from <strong>EPITA, Paris</strong>.  
+
+        Over the years, I’ve had the chance to work on diverse projects that challenged me to grow 
+        both technically and personally. My background spans multiple programming languages and 
+        platforms, which allows me to approach complex problems with a practical and solution-oriented mindset.  
+
+        I’m driven by curiosity, a strong work ethic, and the belief that learning never stops. 
+        Beyond writing code, I care about building impactful solutions and collaborating with others 
+        to make ideas come to life. With my experience and passion for IT, I aim to bring real value 
+        to every team I’m part of.  
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
@@ -66,6 +65,6 @@ const About = () => {
       </div>
     </div>
   );
-};
+}
 
 export default SectionWrapper(About, 'about');
